@@ -27,6 +27,9 @@
   "cache": 2,
   "tdd": 1,
   "testing": 1,
-  "ai": 1,
-  "refactoring": 1
+  "ai": 2,
+  "refactoring": 1,
+  "side-project": 1,
+  "vibe-coding": 1,
+  "retrospective": 1
 }
