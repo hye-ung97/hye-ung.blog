@@ -3,6 +3,10 @@
     "name": "Security",
     "count": 3
   },
+  "system-design": {
+    "name": "System Design",
+    "count": 2
+  },
   "http--api": {
     "name": "HTTP & API",
     "count": 5
@@ -10,10 +14,6 @@
   "database": {
     "name": "Database",
     "count": 3
-  },
-  "system-design": {
-    "name": "System Design",
-    "count": 1
   },
   "development-practices": {
     "name": "Development Practices",
